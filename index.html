@@ -1,0 +1,672 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080B10">
+<meta name="description" content="DARKLIN — Asia's Best Non-Toxic Community. One Community. Different Cultures. Zero Toxicity.">
+<meta name="keywords" content="DARKLIN, Discord, Asian Community, Non Toxic Community">
+<title>DARKLIN — Asia's Best Non-Toxic Community</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+ --bg:#080B10;
+ --panel:#101722;
+ --blue:#00D9FF;
+ --white:#FFFFFF;
+ --muted:#A0ADBD;
+ --border:#202D3B;
+}
+
+* {
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+ scroll-behavior:smooth;
+}
+
+body {
+ background:var(--bg);
+ color:var(--white);
+ font-family:Inter,Arial,sans-serif;
+ overflow-x:hidden;
+}
+
+a {
+ color:inherit;
+ text-decoration:none;
+}
+
+nav {
+ height:76px;
+ padding:0 8%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ background:rgba(8,11,16,.95);
+ border-bottom:1px solid var(--border);
+ position:sticky;
+ top:0;
+ z-index:100;
+ backdrop-filter:blur(15px);
+}
+
+.logo {
+ font-size:25px;
+ font-weight:900;
+ letter-spacing:5px;
+}
+
+.logo span,.blue {
+ color:var(--blue);
+}
+
+.nav-links {
+ display:flex;
+ align-items:center;
+ gap:26px;
+}
+
+.nav-links a {
+ font-size:11px;
+ font-weight:800;
+ color:#B8C5D4;
+ transition:.3s;
+}
+
+.nav-links a:hover {
+ color:var(--blue);
+}
+
+.join-btn,.primary-btn {
+ display:inline-block;
+ padding:15px 24px;
+ background:var(--blue);
+ color:#061017;
+ font-size:11px;
+ font-weight:900;
+ letter-spacing:1px;
+ transition:.3s;
+}
+
+.join-btn:hover,.primary-btn:hover {
+ background:white;
+ transform:translateY(-3px);
+}
+
+.menu-btn {
+ display:none;
+ font-size:25px;
+ cursor:pointer;
+}
+
+.hero {
+ min-height:680px;
+ padding:110px 10%;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ background:
+ radial-gradient(ellipse at 85% 40%,rgba(0,217,255,.17),transparent 40%),
+ linear-gradient(110deg,#080B10,#0B1420);
+ position:relative;
+ overflow:hidden;
+}
+
+.hero:after {
+ content:"";
+ position:absolute;
+ width:350px;
+ height:350px;
+ right:8%;
+ top:25%;
+ border:1px solid rgba(0,217,255,.22);
+ transform:rotate(45deg);
+ box-shadow:0 0 100px rgba(0,217,255,.08);
+}
+
+.tag,.section-label {
+ color:var(--blue);
+ font-size:11px;
+ font-weight:900;
+ letter-spacing:4px;
+ margin-bottom:22px;
+}
+
+.hero h1 {
+ font-size:clamp(55px,10vw,112px);
+ line-height:.95;
+ letter-spacing:-5px;
+ font-weight:900;
+ position:relative;
+ z-index:2;
+}
+
+.hero p {
+ max-width:570px;
+ color:var(--muted);
+ font-size:14px;
+ line-height:1.9;
+ margin:28px 0 35px;
+ position:relative;
+ z-index:2;
+}
+
+.hero-buttons {
+ display:flex;
+ gap:15px;
+ flex-wrap:wrap;
+ position:relative;
+ z-index:2;
+}
+
+.secondary-btn {
+ padding:14px 23px;
+ border:1px solid #536274;
+ font-size:11px;
+ font-weight:900;
+ letter-spacing:1px;
+ transition:.3s;
+}
+
+.secondary-btn:hover {
+ border-color:var(--blue);
+ color:var(--blue);
+}
+
+section {
+ padding:100px 10%;
+ scroll-margin-top:80px;
+}
+
+.section-title {
+ font-size:clamp(30px,5vw,53px);
+ font-weight:900;
+ letter-spacing:-2px;
+ margin-bottom:20px;
+}
+
+.section-text {
+ max-width:700px;
+ color:var(--muted);
+ font-size:14px;
+ line-height:1.9;
+}
+
+.about {
+ background:#0C121B;
+}
+
+.why {
+ background:#080B10;
+}
+
+.features,.rules-grid,.event-grid,.team-grid {
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:18px;
+ margin-top:42px;
+}
+
+.card {
+ background:var(--panel);
+ border:1px solid var(--border);
+ padding:30px 25px;
+ transition:.3s;
+}
+
+.card:hover {
+ transform:translateY(-6px);
+ border-color:var(--blue);
+}
+
+.card-number {
+ color:var(--blue);
+ font-size:11px;
+ font-weight:900;
+ letter-spacing:2px;
+}
+
+.card h3 {
+ font-size:16px;
+ margin:19px 0 12px;
+}
+
+.card p {
+ color:var(--muted);
+ font-size:12px;
+ line-height:1.9;
+}
+
+.community {
+ background:#0B111A;
+}
+
+.rules {
+ background:#080B10;
+}
+
+.rule-card {
+ background:#111A25;
+ padding:23px;
+ border-left:2px solid var(--blue);
+}
+
+.rule-card h3 {
+ font-size:13px;
+ margin-bottom:10px;
+}
+
+.rule-card p {
+ color:var(--muted);
+ font-size:12px;
+ line-height:1.8;
+}
+
+.events {
+ background:#0C121B;
+}
+
+.team {
+ background:#080B10;
+}
+
+.member {
+ text-align:center;
+ padding:40px 20px;
+}
+
+.member-avatar {
+ width:90px;
+ height:90px;
+ margin:0 auto 22px;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ background:#102431;
+ border:1px solid #087C99;
+ color:var(--blue);
+ font-size:32px;
+ font-weight:900;
+}
+
+.member h3 {
+ letter-spacing:2px;
+ margin:12px 0;
+}
+
+.member p {
+ color:var(--muted);
+ font-size:11px;
+}
+
+.member a {
+ display:inline-block;
+ color:var(--blue);
+ font-size:11px;
+ margin-top:14px;
+}
+
+.contact {
+ text-align:center;
+ background:
+ radial-gradient(ellipse at center,rgba(0,217,255,.13),transparent 65%),
+ #080B10;
+}
+
+.contact .section-text {
+ margin:0 auto 30px;
+}
+
+footer {
+ background:#05080D;
+ padding:55px 10% 25px;
+ border-top:1px solid var(--border);
+}
+
+.footer-content {
+ display:flex;
+ justify-content:space-between;
+ gap:35px;
+ flex-wrap:wrap;
+}
+
+footer h3 {
+ font-size:24px;
+ letter-spacing:4px;
+ margin-bottom:15px;
+}
+
+footer p,footer a {
+ color:#8998A9;
+ font-size:12px;
+ line-height:2;
+}
+
+footer a:hover {
+ color:var(--blue);
+}
+
+.footer-bottom {
+ border-top:1px solid var(--border);
+ margin-top:40px;
+ padding-top:22px;
+ display:flex;
+ justify-content:space-between;
+ flex-wrap:wrap;
+ gap:15px;
+ color:#748194;
+ font-size:10px;
+}
+
+@media(max-width:850px) {
+ nav {
+  padding:0 6%;
+ }
+
+ .menu-btn {
+  display:block;
+ }
+
+ .nav-links {
+  display:none;
+  position:absolute;
+  top:76px;
+  left:0;
+  width:100%;
+  padding:25px;
+  background:#080B10;
+  border-bottom:1px solid var(--border);
+  flex-direction:column;
+ }
+
+ .nav-links.active {
+  display:flex;
+ }
+
+ .hero {
+  min-height:600px;
+  padding:90px 7%;
+ }
+
+ .hero h1 {
+  letter-spacing:-3px;
+ }
+
+ .hero:after {
+  width:170px;
+  height:170px;
+  right:-50px;
+ }
+
+ section {
+  padding:75px 7%;
+ }
+
+ .features,.rules-grid,.event-grid,.team-grid {
+  grid-template-columns:1fr;
+ }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+ <a href="#home" class="logo">DARK<span>LIN</span></a>
+ <div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+ <div class="nav-links" id="navLinks">
+  <a href="#home">HOME</a>
+  <a href="#about">ABOUT</a>
+  <a href="#why">WHY JOIN</a>
+  <a href="#community">COMMUNITY</a>
+  <a href="#rules">RULES</a>
+  <a href="#events">EVENTS</a>
+  <a href="#team">TEAM</a>
+  <a href="https://discord.gg/darklin" class="join-btn">JOIN DISCORD ↗</a>
+ </div>
+</nav>
+
+<header class="hero" id="home">
+ <div class="tag">ESTABLISHED 2022 · INTERNATIONAL COMMUNITY</div>
+ <h1>WELCOME TO<br><span class="blue">DARKLIN.</span></h1>
+ <h2 class="blue" style="font-size:clamp(17px,3vw,25px);margin-top:24px;">
+ ASIA'S BEST NON-TOXIC COMMUNITY
+ </h2>
+ <p>
+ One Community. Different Cultures. Zero Toxicity.
+ Meet new people, explore different cultures, build genuine friendships and become part of our international community.
+ </p>
+ <div class="hero-buttons">
+  <a href="https://discord.gg/darklin" class="primary-btn">JOIN DARKLIN ↗</a>
+  <a href="#about" class="secondary-btn">DISCOVER OUR COMMUNITY</a>
+ </div>
+</header>
+
+<section class="about" id="about">
+ <div class="section-label">01 / ABOUT DARKLIN</div>
+ <h2 class="section-title">MORE THAN JUST<br>A DISCORD SERVER.</h2>
+ <p class="section-text">
+ DARKLIN is an Asian-focused international community where people from different countries connect, communicate and build genuine friendships.
+ Our mission is to create a friendly, respectful and non-toxic environment for everyone.
+ </p>
+ <p class="blue" style="margin-top:25px;font-size:12px;font-weight:900;letter-spacing:2px;">
+ RESPECT · FRIENDSHIP · UNITY
+ </p>
+</section>
+
+<section class="why" id="why">
+ <div class="section-label">02 / WHY DARKLIN</div>
+ <h2 class="section-title">A PLACE WHERE<br>EVERYONE BELONGS.</h2>
+
+ <div class="features">
+  <div class="card">
+   <div class="card-number">01</div>
+   <h3>FRIENDLY COMMUNITY</h3>
+   <p>Meet friendly people and make new connections.</p>
+  </div>
+  <div class="card">
+   <div class="card-number">02</div>
+   <h3>ASIAN COMMUNITY</h3>
+   <p>Connect with people from different Asian countries.</p>
+  </div>
+  <div class="card">
+   <div class="card-number">03</div>
+   <h3>ZERO TOXICITY</h3>
+   <p>Respect, kindness and a positive environment.</p>
+  </div>
+  <div class="card">
+   <div class="card-number">04</div>
+   <h3>GLOBAL FRIENDSHIP</h3>
+   <p>Build friendships beyond borders.</p>
+  </div>
+  <div class="card">
+   <div class="card-number">05</div>
+   <h3>COMMUNITY EVENTS</h3>
+   <p>Enjoy activities, games and community events.</p>
+  </div>
+  <div class="card">
+   <div class="card-number">06</div>
+   <h3>SAFE ENVIRONMENT</h3>
+   <p>A welcoming and respectful space for everyone.</p>
+  </div>
+ </div>
+</section>
+
+<section class="community" id="community">
+ <div class="section-label">03 / OUR COMMUNITY</div>
+ <h2 class="section-title">YOUR PLACE TO CONNECT.</h2>
+ <p class="section-text">Different backgrounds. Different stories. One community.</p>
+
+ <div class="features">
+  <div class="card">
+   <div class="card-number">CONNECT</div>
+   <h3>MEET NEW PEOPLE</h3>
+   <p>Connect with people from different countries and cultures.</p>
+  </div>
+  <div class="card">
+   <div class="card-number">EXPRESS</div>
+   <h3>BE YOURSELF</h3>
+   <p>Share your interests, thoughts and experiences respectfully.</p>
+  </div>
+  <div class="card">
+   <div class="card-number">BELONG</div>
+   <h3>BUILD FRIENDSHIPS</h3>
+   <p>Create meaningful connections that go beyond borders.</p>
+  </div>
+ </div>
+</section>
+
+<section class="rules" id="rules">
+ <div class="section-label">04 / COMMUNITY GUIDELINES</div>
+ <h2 class="section-title">OUR COMMUNITY RULES.</h2>
+ <p class="section-text">
+ Our community is built on respect, friendship and positivity. Everyone deserves a safe and welcoming environment.
+ </p>
+
+ <div class="rules-grid">
+  <div class="rule-card">
+   <h3>01 — RESPECT EVERYONE</h3>
+   <p>Treat all members with kindness and respect, regardless of nationality, culture or background.</p>
+  </div>
+  <div class="rule-card">
+   <h3>02 — ZERO TOXICITY</h3>
+   <p>No unnecessary drama, hate speech, bullying or toxic behaviour.</p>
+  </div>
+  <div class="rule-card">
+   <h3>03 — NO HARASSMENT</h3>
+   <p>Respect personal boundaries. Do not threaten, harass or repeatedly disturb others.</p>
+  </div>
+  <div class="rule-card">
+   <h3>04 — NO SPAM</h3>
+   <p>Avoid flooding chats, excessive mentions and unwanted advertisements.</p>
+  </div>
+  <div class="rule-card">
+   <h3>05 — KEEP IT SAFE</h3>
+   <p>Do not share private information or harmful content.</p>
+  </div>
+  <div class="rule-card">
+   <h3>06 — FOLLOW STAFF INSTRUCTIONS</h3>
+   <p>Respect moderation decisions and contact staff if you need help.</p>
+  </div>
+ </div>
+
+ <p class="blue" style="margin-top:30px;font-size:12px;font-weight:900;letter-spacing:2px;">
+ RESPECT · FRIENDSHIP · UNITY
+ </p>
+</section>
+
+<section class="events" id="events">
+ <div class="section-label">05 / COMMUNITY ACTIVITIES</div>
+ <h2 class="section-title">MORE THAN JUST CHATTING.</h2>
+ <p class="section-text">Discover new experiences and enjoy activities together.</p>
+
+ <div class="event-grid">
+  <div class="card">
+   <div class="card-number">01</div>
+   <h3>GAMING NIGHTS</h3>
+   <p>Play together and enjoy friendly competition.</p>
+  </div>
+  <div class="card">
+   <div class="card-number">02</div>
+   <h3>VOICE CHAT HANGOUTS</h3>
+   <p>Meet new people and enjoy conversations.</p>
+  </div>
+  <div class="card">
+   <div class="card-number">03</div>
+   <h3>COMMUNITY ACTIVITIES</h3>
+   <p>Take part in fun activities with members.</p>
+  </div>
+  <div class="card">
+   <div class="card-number">04</div>
+   <h3>SPECIAL EVENTS</h3>
+   <p>Celebrate special occasions together.</p>
+  </div>
+  <div class="card">
+   <div class="card-number">05</div>
+   <h3>FRIENDSHIP</h3>
+   <p>Build genuine friendships across different countries.</p>
+  </div>
+ </div>
+</section>
+
+<section class="team" id="team">
+ <div class="section-label">06 / THE PEOPLE BEHIND DARKLIN</div>
+ <h2 class="section-title">MEET OUR TEAM.</h2>
+ <p class="section-text">The people working together to keep DARKLIN friendly, active and welcoming.</p>
+
+ <div class="team-grid">
+  <div class="card member">
+   <div class="member-avatar">R</div>
+   <h3>REYAD</h3>
+   <p>TEAM MEMBER 01</p>
+   <a href="https://discord.com/users/149504264072960834" target="_blank">DISCORD PROFILE ↗</a>
+  </div>
+  <div class="card member">
+   <div class="member-avatar">S</div>
+   <h3>SISSI</h3>
+   <p>TEAM MEMBER 02</p>
+   <a href="https://discord.com/users/21580612470194700305" target="_blank">DISCORD PROFILE ↗</a>
+  </div>
+  <div class="card member">
+   <div class="member-avatar">T</div>
+   <h3>TAMIM</h3>
+   <p>TEAM MEMBER 03</p>
+   <a href="https://discord.gg/vYaUSAqH" target="_blank">DISCORD INVITE ↗</a>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="section-label">07 / CONTACT & SUPPORT</div>
+ <h2 class="section-title">READY TO ENTER?</h2>
+ <p class="section-text">
+ Have questions, suggestions or need assistance?
+ Connect with the DARKLIN community.
+ Join us and become part of our growing international community.
+ </p>
+ <a href="https://discord.gg/darklin" class="primary-btn">JOIN DARKLIN ↗</a>
+</section>
+
+<footer>
+ <div class="footer-content">
+  <div>
+   <h3>DARK<span class="blue">LIN</span></h3>
+   <p>ASIA'S BEST NON-TOXIC COMMUNITY</p>
+   <p>One Community. Different Cultures. Zero Toxicity.</p>
+  </div>
+
+  <div>
+   <p><strong style="color:white">EXPLORE</strong></p>
+   <p><a href="#home">Home</a></p>
+   <p><a href="#about">About</a></p>
+   <p><a href="#rules">Community Rules</a></p>
+   <p><a href="#events">Events</a></p>
+   <p><a href="#team">Meet Our Team</a></p>
+  </div>
+
+  <div>
+   <p><strong style="color:white">COMMUNITY</strong></p>
+   <p><a href="https://discord.gg/darklin">Discord Server ↗</a></p>
+   <p>Created with love by Sissi & Tamim.Reyad.</p>
+  </div>
+ </div>
+
+ <div class="footer-bottom">
+  <span>© 2022 DARKLIN. All Rights Reserved.</span>
+  <span>ONE COMMUNITY. DIFFERENT CULTURES. ZERO TOXICITY.</span>
+ </div>
+</footer>
+
+<script>
+function toggleMenu() {
+ document.getElementById('navLinks').classList.toggle('active');
+}
+</script>
+
+</body>
+</html>
