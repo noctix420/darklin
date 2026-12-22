@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,30 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080B10">
 
-<!-- SEO -->
 <title>DARKLIN | Asia's Best Non-Toxic Discord Community</title>
 <meta name="description" content="Discover DARKLIN, an Asian-focused international Discord community established in 2022. Meet new people, connect across cultures, enjoy events and build genuine friendships in a friendly, respectful and non-toxic environment.">
 <meta name="robots" content="index, follow">
 <meta name="googlebot" content="index, follow">
-
-<!-- GOOGLE SEARCH CONSOLE VERIFICATION -->
-<meta name="google-site-verification" content="mhnL5PTdh_acMmSzQlqyvS5LZ-KnpJJ8EYpKO2PcfWY" />
+<meta name="google-site-verification" content="mhnL5PTdh_acMmSzQlqyvS5LZ-KnpJJ8EYpKO2PcfWY">
 
 <link rel="canonical" href="https://noctix420.github.io/darklin/">
 
-<!-- Open Graph / Discord / Facebook -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DARKLIN">
 <meta property="og:title" content="DARKLIN | Asia's Best Non-Toxic Discord Community">
 <meta property="og:description" content="One Community. Different Cultures. Zero Toxicity. Join DARKLIN, an international Asian-focused Discord community established in 2022.">
 <meta property="og:url" content="https://noctix420.github.io/darklin/">
 
-<!-- Twitter -->
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="DARKLIN | Asia's Best Non-Toxic Discord Community">
 <meta name="twitter:description" content="One Community. Different Cultures. Zero Toxicity. Discover DARKLIN and connect with people across cultures.">
 
-<!-- Structured Data -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -37,9 +30,7 @@
   "name": "DARKLIN",
   "url": "https://noctix420.github.io/darklin/",
   "description": "An Asian-focused international Discord community established in 2022, bringing people together through friendship, respect and positive communication.",
-  "sameAs": [
-    "https://discord.gg/darklin"
-  ]
+  "sameAs": ["https://discord.gg/darklin"]
 }
 </script>
 
@@ -94,9 +85,7 @@ nav {
  letter-spacing:5px;
 }
 
-.logo span,.blue {
- color:var(--blue);
-}
+.logo span,.blue { color:var(--blue); }
 
 .nav-links {
  display:flex;
@@ -111,9 +100,7 @@ nav {
  transition:.3s;
 }
 
-.nav-links a:hover {
- color:var(--blue);
-}
+.nav-links a:hover { color:var(--blue); }
 
 .join-btn,.primary-btn {
  display:inline-block;
@@ -230,13 +217,8 @@ section {
  line-height:1.9;
 }
 
-.about {
- background:#0C121B;
-}
-
-.why {
- background:#080B10;
-}
+.about { background:#0C121B; }
+.why { background:#080B10; }
 
 .features,.rules-grid,.event-grid,.team-grid {
  display:grid;
@@ -275,13 +257,8 @@ section {
  line-height:1.9;
 }
 
-.community {
- background:#0B111A;
-}
-
-.rules {
- background:#080B10;
-}
+.community { background:#0B111A; }
+.rules { background:#080B10; }
 
 .rule-card {
  background:#111A25;
@@ -300,13 +277,8 @@ section {
  line-height:1.8;
 }
 
-.events {
- background:#0C121B;
-}
-
-.team {
- background:#080B10;
-}
+.events { background:#0C121B; }
+.team { background:#080B10; }
 
 .member {
  text-align:center;
@@ -355,6 +327,89 @@ section {
  margin:0 auto 30px;
 }
 
+/* FOLLOW SECTION */
+
+.follow-section {
+ text-align:center;
+ background:
+ radial-gradient(ellipse at center,rgba(0,217,255,.10),transparent 65%),
+ #0C121B;
+}
+
+.follow-panel {
+ max-width:650px;
+ margin:40px auto 0;
+ padding:45px 25px;
+ background:rgba(16,23,34,.9);
+ border:1px solid var(--border);
+}
+
+.follow-panel h3 {
+ font-size:21px;
+ margin-bottom:12px;
+ letter-spacing:1px;
+}
+
+.follow-description {
+ color:var(--muted);
+ font-size:13px;
+ line-height:1.8;
+ margin-bottom:28px;
+}
+
+.follow-count {
+ color:var(--blue);
+ font-size:clamp(42px,10vw,65px);
+ font-weight:900;
+ letter-spacing:-2px;
+ margin:10px 0;
+}
+
+.follow-caption {
+ color:var(--muted);
+ font-size:11px;
+ font-weight:800;
+ letter-spacing:3px;
+ margin-bottom:25px;
+}
+
+.follow-btn {
+ display:inline-block;
+ min-width:190px;
+ padding:16px 25px;
+ border:1px solid var(--blue);
+ background:var(--blue);
+ color:#061017;
+ font-size:12px;
+ font-weight:900;
+ letter-spacing:1px;
+ cursor:pointer;
+ transition:.3s;
+}
+
+.follow-btn:hover {
+ background:transparent;
+ color:var(--blue);
+}
+
+.follow-btn.following {
+ background:transparent;
+ color:var(--blue);
+}
+
+.follow-btn:disabled {
+ opacity:.5;
+ cursor:not-allowed;
+}
+
+.follow-status {
+ min-height:20px;
+ margin-top:18px;
+ color:var(--muted);
+ font-size:12px;
+ line-height:1.6;
+}
+
 footer {
  background:#05080D;
  padding:55px 10% 25px;
@@ -380,9 +435,7 @@ footer p,footer a {
  line-height:2;
 }
 
-footer a:hover {
- color:var(--blue);
-}
+footer a:hover { color:var(--blue); }
 
 .footer-bottom {
  border-top:1px solid var(--border);
@@ -397,9 +450,7 @@ footer a:hover {
 }
 
 @media(max-width:850px) {
- nav {
-  padding:0 6%;
- }
+ nav { padding:0 6%; }
 
  .menu-btn {
   display:block;
@@ -417,18 +468,14 @@ footer a:hover {
   flex-direction:column;
  }
 
- .nav-links.active {
-  display:flex;
- }
+ .nav-links.active { display:flex; }
 
  .hero {
   min-height:600px;
   padding:90px 7%;
  }
 
- .hero h1 {
-  letter-spacing:-3px;
- }
+ .hero h1 { letter-spacing:-3px; }
 
  .hero:after {
   width:170px;
@@ -436,13 +483,13 @@ footer a:hover {
   right:-50px;
  }
 
- section {
-  padding:75px 7%;
- }
+ section { padding:75px 7%; }
 
  .features,.rules-grid,.event-grid,.team-grid {
   grid-template-columns:1fr;
  }
+
+ .follow-panel { padding:35px 18px; }
 }
 </style>
 </head>
@@ -461,6 +508,7 @@ footer a:hover {
   <a href="#rules">RULES</a>
   <a href="#events">EVENTS</a>
   <a href="#team">TEAM</a>
+  <a href="#follow">FOLLOW</a>
   <a href="https://discord.gg/darklin" class="join-btn">JOIN DISCORD ↗</a>
  </div>
 </nav>
@@ -655,8 +703,35 @@ footer a:hover {
  </div>
 </section>
 
+<!-- FOLLOW SECTION -->
+<section class="follow-section" id="follow">
+ <div class="section-label">07 / SUPPORT DARKLIN</div>
+ <h2 class="section-title">FOLLOW OUR JOURNEY.</h2>
+ <p class="section-text" style="margin:auto;">
+ Be part of the DARKLIN journey. Show your support and help our community grow.
+ </p>
+
+ <div class="follow-panel">
+  <h3>THE DARKLIN COMMUNITY</h3>
+  <p class="follow-description">
+   No account. No password. Just one click to follow DARKLIN from this browser.
+  </p>
+
+  <div class="follow-count" id="followerCount">—</div>
+  <div class="follow-caption">COMMUNITY FOLLOWERS</div>
+
+  <button class="follow-btn" id="followButton" type="button" disabled>
+   LOADING...
+  </button>
+
+  <div class="follow-status" id="followStatus" aria-live="polite">
+   Connecting to DARKLIN...
+  </div>
+ </div>
+</section>
+
 <section class="contact" id="contact">
- <div class="section-label">07 / CONTACT & SUPPORT</div>
+ <div class="section-label">08 / CONTACT & SUPPORT</div>
  <h2 class="section-title">READY TO ENTER?</h2>
  <p class="section-text">
  Have questions, suggestions or need assistance?
@@ -681,6 +756,7 @@ footer a:hover {
    <p><a href="#rules">Community Rules</a></p>
    <p><a href="#events">Events</a></p>
    <p><a href="#team">Meet Our Team</a></p>
+   <p><a href="#follow">Follow DARKLIN</a></p>
   </div>
 
   <div>
@@ -700,6 +776,131 @@ footer a:hover {
 function toggleMenu() {
  document.getElementById('navLinks').classList.toggle('active');
 }
+</script>
+
+<!-- SUPABASE FOLLOW SYSTEM -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+const SUPABASE_URL = "https://fthcztfxpqzuzcsqxjiu.supabase.co";
+const SUPABASE_KEY = "sb_publishable_wz8N-WU7C0NtVv3r9TpCWA_pKeucXAx";
+
+const { createClient } = supabase;
+const db = createClient(SUPABASE_URL, SUPABASE_KEY);
+
+const countElement = document.getElementById("followerCount");
+const followButton = document.getElementById("followButton");
+const statusElement = document.getElementById("followStatus");
+
+const STORAGE_KEY = "darklin_visitor_id";
+
+function getVisitorId() {
+ let id = localStorage.getItem(STORAGE_KEY);
+
+ if (!id) {
+  id = crypto.randomUUID();
+  localStorage.setItem(STORAGE_KEY, id);
+ }
+
+ return id;
+}
+
+let visitorId;
+
+function showStatus(message, isError = false) {
+ statusElement.textContent = message;
+ statusElement.style.color = isError ? "#FF7777" : "#A0ADBD";
+}
+
+function setFollowing(isFollowing) {
+ followButton.textContent = isFollowing ? "UNFOLLOW DARKLIN" : "FOLLOW DARKLIN";
+ followButton.classList.toggle("following", isFollowing);
+ followButton.dataset.following = String(isFollowing);
+ followButton.disabled = false;
+}
+
+async function updateFollowerCount() {
+ const { count, error } = await db
+  .from("darklin_public_follows")
+  .select("*", { count: "exact", head: true });
+
+ if (error) {
+  console.error("Follower count error:", error);
+  countElement.textContent = "—";
+  showStatus("Could not load follower count. Please refresh.", true);
+  return false;
+ }
+
+ countElement.textContent = Number(count || 0).toLocaleString();
+ return true;
+}
+
+async function loadFollowStatus() {
+ try {
+  visitorId = getVisitorId();
+
+  const { data, error } = await db
+   .from("darklin_public_follows")
+   .select("visitor_id")
+   .eq("visitor_id", visitorId)
+   .maybeSingle();
+
+  if (error) throw error;
+
+  setFollowing(Boolean(data));
+  showStatus(data ? "You are following DARKLIN from this browser." : "You are not following DARKLIN yet.");
+
+  await updateFollowerCount();
+
+ } catch (error) {
+  console.error("Follow setup error:", error);
+  followButton.disabled = true;
+  followButton.textContent = "UNAVAILABLE";
+  showStatus("Connection failed. Please refresh and try again.", true);
+ }
+}
+
+followButton.addEventListener("click", async function() {
+ if (!visitorId || followButton.disabled) return;
+
+ const isFollowing = followButton.dataset.following === "true";
+
+ followButton.disabled = true;
+ followButton.textContent = "PLEASE WAIT...";
+
+ try {
+  if (isFollowing) {
+   const { error } = await db
+    .from("darklin_public_follows")
+    .delete()
+    .eq("visitor_id", visitorId);
+
+   if (error) throw error;
+
+   setFollowing(false);
+   showStatus("You have unfollowed DARKLIN.");
+
+  } else {
+   const { error } = await db
+    .from("darklin_public_follows")
+    .insert([{ visitor_id: visitorId }]);
+
+   if (error && error.code !== "23505") throw error;
+
+   setFollowing(true);
+   showStatus("Thank you for supporting DARKLIN!");
+  }
+
+  await updateFollowerCount();
+
+ } catch (error) {
+  console.error("Follow action error:", error);
+  showStatus("Something went wrong. Please try again.", true);
+  setFollowing(isFollowing);
+ }
+});
+
+loadFollowStatus();
 </script>
 
 </body>
