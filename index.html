@@ -178,6 +178,7 @@ nav {
 
 .hero-buttons {
  display:flex;
+ align-items:center;
  gap:15px;
  flex-wrap:wrap;
  position:relative;
@@ -185,8 +186,10 @@ nav {
 }
 
 .secondary-btn {
+ display:inline-block;
  padding:14px 23px;
  border:1px solid #536274;
+ color:white;
  font-size:11px;
  font-weight:900;
  letter-spacing:1px;
@@ -490,6 +493,15 @@ footer a:hover { color:var(--blue); }
  }
 
  .follow-panel { padding:35px 18px; }
+
+ .hero-buttons {
+  gap:12px;
+ }
+
+ .hero-buttons a {
+  text-align:center;
+  flex:1 1 150px;
+ }
 }
 </style>
 </head>
@@ -502,217 +514,55 @@ footer a:hover { color:var(--blue); }
 
  <div class="nav-links" id="navLinks">
   <a href="#home">HOME</a>
+  <a href="#follow">FOLLOW</a>
   <a href="#about">ABOUT</a>
   <a href="#why">WHY JOIN</a>
   <a href="#community">COMMUNITY</a>
   <a href="#rules">RULES</a>
   <a href="#events">EVENTS</a>
   <a href="#team">TEAM</a>
-  <a href="#follow">FOLLOW</a>
   <a href="https://discord.gg/darklin" class="join-btn">JOIN DISCORD ↗</a>
  </div>
 </nav>
 
 <header class="hero" id="home">
  <div class="tag">ESTABLISHED 2022 · INTERNATIONAL COMMUNITY</div>
+
  <h1>WELCOME TO<br><span class="blue">DARKLIN.</span></h1>
+
  <h2 class="blue" style="font-size:clamp(17px,3vw,25px);margin-top:24px;">
  ASIA'S BEST NON-TOXIC COMMUNITY
  </h2>
+
  <p>
  One Community. Different Cultures. Zero Toxicity.
  Meet new people, explore different cultures, build genuine friendships and become part of our international community.
  </p>
+
  <div class="hero-buttons">
-  <a href="https://discord.gg/darklin" class="primary-btn">JOIN DARKLIN ↗</a>
-  <a href="#about" class="secondary-btn">DISCOVER OUR COMMUNITY</a>
+  <a href="https://discord.gg/darklin" class="primary-btn">
+   JOIN DARKLIN ↗
+  </a>
+
+  <a href="#follow" class="secondary-btn">
+   FOLLOW DARKLIN +
+  </a>
  </div>
 </header>
 
-<section class="about" id="about">
- <div class="section-label">01 / ABOUT DARKLIN</div>
- <h2 class="section-title">MORE THAN JUST<br>A DISCORD SERVER.</h2>
- <p class="section-text">
- DARKLIN is an Asian-focused international Discord community where people from different Asian countries and around the world connect, communicate and build genuine friendships.
- Our mission is to create a friendly, respectful and non-toxic environment for everyone.
- </p>
- <p class="blue" style="margin-top:25px;font-size:12px;font-weight:900;letter-spacing:2px;">
- RESPECT · FRIENDSHIP · UNITY
- </p>
-</section>
+<!-- FOLLOW SECTION: RIGHT AFTER HERO -->
 
-<section class="why" id="why">
- <div class="section-label">02 / WHY DARKLIN</div>
- <h2 class="section-title">A PLACE WHERE<br>EVERYONE BELONGS.</h2>
-
- <div class="features">
-  <div class="card">
-   <div class="card-number">01</div>
-   <h3>FRIENDLY COMMUNITY</h3>
-   <p>Meet friendly people and make new connections.</p>
-  </div>
-  <div class="card">
-   <div class="card-number">02</div>
-   <h3>ASIAN COMMUNITY</h3>
-   <p>Connect with people from different Asian countries.</p>
-  </div>
-  <div class="card">
-   <div class="card-number">03</div>
-   <h3>ZERO TOXICITY</h3>
-   <p>Respect, kindness and a positive environment.</p>
-  </div>
-  <div class="card">
-   <div class="card-number">04</div>
-   <h3>GLOBAL FRIENDSHIP</h3>
-   <p>Build friendships beyond borders.</p>
-  </div>
-  <div class="card">
-   <div class="card-number">05</div>
-   <h3>COMMUNITY EVENTS</h3>
-   <p>Enjoy activities, games and community events.</p>
-  </div>
-  <div class="card">
-   <div class="card-number">06</div>
-   <h3>SAFE ENVIRONMENT</h3>
-   <p>A welcoming and respectful space for everyone.</p>
-  </div>
- </div>
-</section>
-
-<section class="community" id="community">
- <div class="section-label">03 / OUR COMMUNITY</div>
- <h2 class="section-title">YOUR PLACE TO CONNECT.</h2>
- <p class="section-text">Different backgrounds. Different stories. One community.</p>
-
- <div class="features">
-  <div class="card">
-   <div class="card-number">CONNECT</div>
-   <h3>MEET NEW PEOPLE</h3>
-   <p>Connect with people from different countries and cultures.</p>
-  </div>
-  <div class="card">
-   <div class="card-number">EXPRESS</div>
-   <h3>BE YOURSELF</h3>
-   <p>Share your interests, thoughts and experiences respectfully.</p>
-  </div>
-  <div class="card">
-   <div class="card-number">BELONG</div>
-   <h3>BUILD FRIENDSHIPS</h3>
-   <p>Create meaningful connections that go beyond borders.</p>
-  </div>
- </div>
-</section>
-
-<section class="rules" id="rules">
- <div class="section-label">04 / COMMUNITY GUIDELINES</div>
- <h2 class="section-title">OUR COMMUNITY RULES.</h2>
- <p class="section-text">
- Our community is built on respect, friendship and positivity. Everyone deserves a safe and welcoming environment.
- </p>
-
- <div class="rules-grid">
-  <div class="rule-card">
-   <h3>01 — RESPECT EVERYONE</h3>
-   <p>Treat all members with kindness and respect, regardless of nationality, culture or background.</p>
-  </div>
-  <div class="rule-card">
-   <h3>02 — ZERO TOXICITY</h3>
-   <p>No unnecessary drama, hate speech, bullying or toxic behaviour.</p>
-  </div>
-  <div class="rule-card">
-   <h3>03 — NO HARASSMENT</h3>
-   <p>Respect personal boundaries. Do not threaten, harass or repeatedly disturb others.</p>
-  </div>
-  <div class="rule-card">
-   <h3>04 — NO SPAM</h3>
-   <p>Avoid flooding chats, excessive mentions and unwanted advertisements.</p>
-  </div>
-  <div class="rule-card">
-   <h3>05 — KEEP IT SAFE</h3>
-   <p>Do not share private information or harmful content.</p>
-  </div>
-  <div class="rule-card">
-   <h3>06 — FOLLOW STAFF INSTRUCTIONS</h3>
-   <p>Respect moderation decisions and contact staff if you need help.</p>
-  </div>
- </div>
-
- <p class="blue" style="margin-top:30px;font-size:12px;font-weight:900;letter-spacing:2px;">
- RESPECT · FRIENDSHIP · UNITY
- </p>
-</section>
-
-<section class="events" id="events">
- <div class="section-label">05 / COMMUNITY ACTIVITIES</div>
- <h2 class="section-title">MORE THAN JUST CHATTING.</h2>
- <p class="section-text">Discover new experiences and enjoy activities together.</p>
-
- <div class="event-grid">
-  <div class="card">
-   <div class="card-number">01</div>
-   <h3>GAMING NIGHTS</h3>
-   <p>Play together and enjoy friendly competition.</p>
-  </div>
-  <div class="card">
-   <div class="card-number">02</div>
-   <h3>VOICE CHAT HANGOUTS</h3>
-   <p>Meet new people and enjoy conversations.</p>
-  </div>
-  <div class="card">
-   <div class="card-number">03</div>
-   <h3>COMMUNITY ACTIVITIES</h3>
-   <p>Take part in fun activities with members.</p>
-  </div>
-  <div class="card">
-   <div class="card-number">04</div>
-   <h3>SPECIAL EVENTS</h3>
-   <p>Celebrate special occasions together.</p>
-  </div>
-  <div class="card">
-   <div class="card-number">05</div>
-   <h3>FRIENDSHIP</h3>
-   <p>Build genuine friendships across different countries.</p>
-  </div>
- </div>
-</section>
-
-<section class="team" id="team">
- <div class="section-label">06 / THE PEOPLE BEHIND DARKLIN</div>
- <h2 class="section-title">MEET OUR TEAM.</h2>
- <p class="section-text">The people working together to keep DARKLIN friendly, active and welcoming.</p>
-
- <div class="team-grid">
-  <div class="card member">
-   <div class="member-avatar">R</div>
-   <h3>REYAD</h3>
-   <p>TEAM MEMBER 01</p>
-   <a href="https://discord.com/users/149504264072960834" target="_blank" rel="noopener noreferrer">DISCORD PROFILE ↗</a>
-  </div>
-  <div class="card member">
-   <div class="member-avatar">S</div>
-   <h3>SISSI</h3>
-   <p>TEAM MEMBER 02</p>
-   <a href="https://discord.com/users/21580612470194700305" target="_blank" rel="noopener noreferrer">DISCORD PROFILE ↗</a>
-  </div>
-  <div class="card member">
-   <div class="member-avatar">T</div>
-   <h3>TAMIM</h3>
-   <p>TEAM MEMBER 03</p>
-   <a href="https://discord.gg/vYaUSAqH" target="_blank" rel="noopener noreferrer">DISCORD INVITE ↗</a>
-  </div>
- </div>
-</section>
-
-<!-- FOLLOW SECTION -->
 <section class="follow-section" id="follow">
- <div class="section-label">07 / SUPPORT DARKLIN</div>
+ <div class="section-label">01 / SUPPORT DARKLIN</div>
  <h2 class="section-title">FOLLOW OUR JOURNEY.</h2>
+
  <p class="section-text" style="margin:auto;">
  Be part of the DARKLIN journey. Show your support and help our community grow.
  </p>
 
  <div class="follow-panel">
   <h3>THE DARKLIN COMMUNITY</h3>
+
   <p class="follow-description">
    No account. No password. Just one click to follow DARKLIN from this browser.
   </p>
@@ -730,14 +580,211 @@ footer a:hover { color:var(--blue); }
  </div>
 </section>
 
+<section class="about" id="about">
+ <div class="section-label">02 / ABOUT DARKLIN</div>
+ <h2 class="section-title">MORE THAN JUST<br>A DISCORD SERVER.</h2>
+
+ <p class="section-text">
+ DARKLIN is an Asian-focused international Discord community where people from different Asian countries and around the world connect, communicate and build genuine friendships.
+ Our mission is to create a friendly, respectful and non-toxic environment for everyone.
+ </p>
+
+ <p class="blue" style="margin-top:25px;font-size:12px;font-weight:900;letter-spacing:2px;">
+ RESPECT · FRIENDSHIP · UNITY
+ </p>
+</section>
+
+<section class="why" id="why">
+ <div class="section-label">03 / WHY DARKLIN</div>
+ <h2 class="section-title">A PLACE WHERE<br>EVERYONE BELONGS.</h2>
+
+ <div class="features">
+  <div class="card">
+   <div class="card-number">01</div>
+   <h3>FRIENDLY COMMUNITY</h3>
+   <p>Meet friendly people and make new connections.</p>
+  </div>
+
+  <div class="card">
+   <div class="card-number">02</div>
+   <h3>ASIAN COMMUNITY</h3>
+   <p>Connect with people from different Asian countries.</p>
+  </div>
+
+  <div class="card">
+   <div class="card-number">03</div>
+   <h3>ZERO TOXICITY</h3>
+   <p>Respect, kindness and a positive environment.</p>
+  </div>
+
+  <div class="card">
+   <div class="card-number">04</div>
+   <h3>GLOBAL FRIENDSHIP</h3>
+   <p>Build friendships beyond borders.</p>
+  </div>
+
+  <div class="card">
+   <div class="card-number">05</div>
+   <h3>COMMUNITY EVENTS</h3>
+   <p>Enjoy activities, games and community events.</p>
+  </div>
+
+  <div class="card">
+   <div class="card-number">06</div>
+   <h3>SAFE ENVIRONMENT</h3>
+   <p>A welcoming and respectful space for everyone.</p>
+  </div>
+ </div>
+</section>
+
+<section class="community" id="community">
+ <div class="section-label">04 / OUR COMMUNITY</div>
+ <h2 class="section-title">YOUR PLACE TO CONNECT.</h2>
+ <p class="section-text">Different backgrounds. Different stories. One community.</p>
+
+ <div class="features">
+  <div class="card">
+   <div class="card-number">CONNECT</div>
+   <h3>MEET NEW PEOPLE</h3>
+   <p>Connect with people from different countries and cultures.</p>
+  </div>
+
+  <div class="card">
+   <div class="card-number">EXPRESS</div>
+   <h3>BE YOURSELF</h3>
+   <p>Share your interests, thoughts and experiences respectfully.</p>
+  </div>
+
+  <div class="card">
+   <div class="card-number">BELONG</div>
+   <h3>BUILD FRIENDSHIPS</h3>
+   <p>Create meaningful connections that go beyond borders.</p>
+  </div>
+ </div>
+</section>
+
+<section class="rules" id="rules">
+ <div class="section-label">05 / COMMUNITY GUIDELINES</div>
+ <h2 class="section-title">OUR COMMUNITY RULES.</h2>
+
+ <p class="section-text">
+ Our community is built on respect, friendship and positivity. Everyone deserves a safe and welcoming environment.
+ </p>
+
+ <div class="rules-grid">
+  <div class="rule-card">
+   <h3>01 — RESPECT EVERYONE</h3>
+   <p>Treat all members with kindness and respect, regardless of nationality, culture or background.</p>
+  </div>
+
+  <div class="rule-card">
+   <h3>02 — ZERO TOXICITY</h3>
+   <p>No unnecessary drama, hate speech, bullying or toxic behaviour.</p>
+  </div>
+
+  <div class="rule-card">
+   <h3>03 — NO HARASSMENT</h3>
+   <p>Respect personal boundaries. Do not threaten, harass or repeatedly disturb others.</p>
+  </div>
+
+  <div class="rule-card">
+   <h3>04 — NO SPAM</h3>
+   <p>Avoid flooding chats, excessive mentions and unwanted advertisements.</p>
+  </div>
+
+  <div class="rule-card">
+   <h3>05 — KEEP IT SAFE</h3>
+   <p>Do not share private information or harmful content.</p>
+  </div>
+
+  <div class="rule-card">
+   <h3>06 — FOLLOW STAFF INSTRUCTIONS</h3>
+   <p>Respect moderation decisions and contact staff if you need help.</p>
+  </div>
+ </div>
+
+ <p class="blue" style="margin-top:30px;font-size:12px;font-weight:900;letter-spacing:2px;">
+ RESPECT · FRIENDSHIP · UNITY
+ </p>
+</section>
+
+<section class="events" id="events">
+ <div class="section-label">06 / COMMUNITY ACTIVITIES</div>
+ <h2 class="section-title">MORE THAN JUST CHATTING.</h2>
+ <p class="section-text">Discover new experiences and enjoy activities together.</p>
+
+ <div class="event-grid">
+  <div class="card">
+   <div class="card-number">01</div>
+   <h3>GAMING NIGHTS</h3>
+   <p>Play together and enjoy friendly competition.</p>
+  </div>
+
+  <div class="card">
+   <div class="card-number">02</div>
+   <h3>VOICE CHAT HANGOUTS</h3>
+   <p>Meet new people and enjoy conversations.</p>
+  </div>
+
+  <div class="card">
+   <div class="card-number">03</div>
+   <h3>COMMUNITY ACTIVITIES</h3>
+   <p>Take part in fun activities with members.</p>
+  </div>
+
+  <div class="card">
+   <div class="card-number">04</div>
+   <h3>SPECIAL EVENTS</h3>
+   <p>Celebrate special occasions together.</p>
+  </div>
+
+  <div class="card">
+   <div class="card-number">05</div>
+   <h3>FRIENDSHIP</h3>
+   <p>Build genuine friendships across different countries.</p>
+  </div>
+ </div>
+</section>
+
+<section class="team" id="team">
+ <div class="section-label">07 / THE PEOPLE BEHIND DARKLIN</div>
+ <h2 class="section-title">MEET OUR TEAM.</h2>
+ <p class="section-text">The people working together to keep DARKLIN friendly, active and welcoming.</p>
+
+ <div class="team-grid">
+  <div class="card member">
+   <div class="member-avatar">R</div>
+   <h3>REYAD</h3>
+   <p>TEAM MEMBER 01</p>
+   <a href="https://discord.com/users/149504264072960834" target="_blank" rel="noopener noreferrer">DISCORD PROFILE ↗</a>
+  </div>
+
+  <div class="card member">
+   <div class="member-avatar">S</div>
+   <h3>SISSI</h3>
+   <p>TEAM MEMBER 02</p>
+   <a href="https://discord.com/users/21580612470194700305" target="_blank" rel="noopener noreferrer">DISCORD PROFILE ↗</a>
+  </div>
+
+  <div class="card member">
+   <div class="member-avatar">T</div>
+   <h3>TAMIM</h3>
+   <p>TEAM MEMBER 03</p>
+   <a href="https://discord.gg/vYaUSAqH" target="_blank" rel="noopener noreferrer">DISCORD INVITE ↗</a>
+  </div>
+ </div>
+</section>
+
 <section class="contact" id="contact">
  <div class="section-label">08 / CONTACT & SUPPORT</div>
  <h2 class="section-title">READY TO ENTER?</h2>
+
  <p class="section-text">
  Have questions, suggestions or need assistance?
  Connect with the DARKLIN community.
  Join us and become part of our growing international community.
  </p>
+
  <a href="https://discord.gg/darklin" class="primary-btn">JOIN DARKLIN ↗</a>
 </section>
 
@@ -752,11 +799,11 @@ footer a:hover { color:var(--blue); }
   <div>
    <p><strong style="color:white">EXPLORE</strong></p>
    <p><a href="#home">Home</a></p>
+   <p><a href="#follow">Follow DARKLIN</a></p>
    <p><a href="#about">About</a></p>
    <p><a href="#rules">Community Rules</a></p>
    <p><a href="#events">Events</a></p>
    <p><a href="#team">Meet Our Team</a></p>
-   <p><a href="#follow">Follow DARKLIN</a></p>
   </div>
 
   <div>
@@ -848,7 +895,12 @@ async function loadFollowStatus() {
   if (error) throw error;
 
   setFollowing(Boolean(data));
-  showStatus(data ? "You are following DARKLIN from this browser." : "You are not following DARKLIN yet.");
+
+  showStatus(
+   data
+    ? "You are following DARKLIN from this browser."
+    : "You are not following DARKLIN yet."
+  );
 
   await updateFollowerCount();
 
